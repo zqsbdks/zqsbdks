@@ -5,6 +5,17 @@
 
 ---
 
+## 🌐 ブラウザで今すぐ体験できる公開デモ（インストール不要・無料公開）
+
+> ※ 無料クラウド環境（Render Free）のため、15分以上アクセスがない後の初回アクセスのみ起動に約30秒かかります。
+
+| アプリ | オンライン体験URL | ログイン・操作メモ |
+| :--- | :--- | :--- |
+| **01 MarketFlow**（マルチ店舗スーパー運営システム） | **[▶ ブラウザで開く（MarketFlow）](https://marketflow-portfolio.onrender.com)** | ログイン画面の **ワンクリック体験ボタン**（店長 `E00001`・高円寺店 ／ 本部 `E00010`・全30店舗閲覧）から即ログイン可 |
+| **02 NovelStudio**（長編創作＆対話型RPGワークベンチ） | **[▶ ブラウザで開く（NovelStudio）](https://novelstudio-portfolio.onrender.com)** | ログイン不要・APIキー不要の **組込みデモモード** ですぐに続写・6層メモリ可視化・対話型RPGを体験可 |
+
+---
+
 ## ▶ 実機デモ動画（2分15秒・音声なし／字幕のみで視聴可）
 
 <p align="center">
@@ -24,12 +35,12 @@
 
 ## 📦 公開ポートフォリオ 4作品
 
-| # | リポジトリ | 技術スタック | 主な機能・品質検証ハイライト |
-| :-: | :--- | :--- | :--- |
-| **01** | [**MarketFlow-Portfolio**](https://github.com/zqsbdks/MarketFlow-Portfolio) | FastAPI · MySQL 8.4 · Redis · Vue 3 · TypeScript · ECharts · Docker | **マルチ店舗運営フルスタックシステム**。30店舗・51万件模擬データ、本部/店舗権限分離＆日英中3言語UI、7日自動発注推奨＆12:00 JST締切ロック、3,288ロット期限追跡、DB行ロック＋楽観ロック(409)＋冪等ID、承認カード付きAI業務アシスタント。`pytest 326` / `mypy 168 files 0 err` / `vitest 37/37` |
-| **02** | [**NovelStudio-Portfolio**](https://github.com/zqsbdks/NovelStudio-Portfolio) | 純 Node.js（外部npm依存ゼロ） · Vanilla HTML/CSS/JS · SSE | **長編小説創作＆対話型RPGワークベンチ**。6層優先度「階層型メモリ予算エンジン」、原子的保存（`tmp+rename`）＋本単位ロック＋Zip-Slip防御ZIPバックアップ、依存ゼロSVG QRスマホ閲覧、キーワード発火「世界書」付き対話型RPG GM＆APIキー不要デモ完備。Playwright E2E `0 Errors` |
-| **03** | [**chongjingwuyu-Portfolio**](https://github.com/zqsbdks/chongjingwuyu-Portfolio) | Godot 4.7.2 Forward+ · GDScript · 自研 `.gdshader` | **『流蛍村物語 2.5D』立体絵本スローライフ**。自研300–400gsm厚紙シェーダー＆9-tap柔影、単一`SubViewport`で17シーン×四季×4時間帯切替、農業/料理/工房(64+画面)・56名村民AI＆2,029通の手紙・170種350gsm紙芸昆虫＆物理紙偶オート斗虫。**523 自動テスト**・**9,173ファイル静的検査 0エラー/0警告** |
-| **04** | [**firefly-village-tales-Portfolio**](https://github.com/zqsbdks/firefly-village-tales-Portfolio) | Godot 4.6.3 · GDScript · JSON単一ルール表 | **『流蛍村物語』第1世代プロジェクト**。`core / runtime / ui` 3層分離アーキテクチャと55/55ツール整合自動テストを確立し、2.5D版への全面刷新の基盤を構築 |
+| # | リポジトリ | オンライン体験 | 技術スタック | 主な機能・品質検証ハイライト |
+| :-: | :--- | :-: | :--- | :--- |
+| **01** | [**MarketFlow-Portfolio**](https://github.com/zqsbdks/MarketFlow-Portfolio) | [**🌐 開く**](https://marketflow-portfolio.onrender.com) | FastAPI · MySQL 8.4 · Redis · Vue 3 · TypeScript · ECharts · Docker | **マルチ店舗運営フルスタックシステム**。30店舗模擬データ、本部/店舗権限分離＆日英中3言語UI、7日自動発注＆12:00 JST締切ロック、ロット期限追跡、DB行ロック＋楽観ロック(409)＋冪等ID、承認カード付きAI業務アシスタント。`pytest 326` / `mypy 168 files 0 err` / `vitest 37/37` |
+| **02** | [**NovelStudio-Portfolio**](https://github.com/zqsbdks/NovelStudio-Portfolio) | [**🌐 開く**](https://novelstudio-portfolio.onrender.com) | 純 Node.js（外部npm依存ゼロ） · Vanilla HTML/CSS/JS · SSE | **長編小説創作＆対話型RPGワークベンチ**。6層優先度「階層型メモリ予算エンジン」、原子的保存（`tmp+rename`）＋本単位ロック＋Zip-Slip防御ZIPバックアップ、依存ゼロSVG QRスマホ閲覧、キーワード発火「世界書」付き対話型RPG GM＆APIキー不要デモ完備。Playwright E2E `0 Errors` |
+| **03** | [**chongjingwuyu-Portfolio**](https://github.com/zqsbdks/chongjingwuyu-Portfolio) | [▶ 動画](https://youtu.be/8keDvTLx0nI?t=64) | Godot 4.7.2 Forward+ · GDScript · 自研 `.gdshader` | **『流蛍村物語 2.5D』立体絵本スローライフ**。自研300–400gsm厚紙シェーダー＆9-tap柔影、単一`SubViewport`で17シーン×四季×4時間帯切替、農業/料理/工房(64+画面)・56名村民AI＆2,029通の手紙・170種350gsm紙芸昆虫＆物理紙偶オート斗虫。**523 自動テスト**・**9,173ファイル静的検査 0エラー/0警告** |
+| **04** | [**firefly-village-tales-Portfolio**](https://github.com/zqsbdks/firefly-village-tales-Portfolio) | [▶ 動画](https://youtu.be/8keDvTLx0nI?t=64) | Godot 4.6.3 · GDScript · JSON単一ルール表 | **『流蛍村物語』第1世代プロジェクト**。`core / runtime / ui` 3層分離アーキテクチャと55/55ツール整合自動テストを確立し、2.5D版への全面刷新の基盤を構築 |
 
 ---
 
